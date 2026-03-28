@@ -3,30 +3,32 @@
 
 unsigned long long numbersFibonacci(int variable) {
 	if (variable <= 0) {
-		std::cout << "Îøèáêà!!!" << std::endl;
+		std::cout << "ÐžÑˆÐ¸Ð±ÐºÐ°!!!" << std::endl;
 		return 0;
 	}
 	if (variable == 1) {
-		std::cout << "×èñëà Ôèáîíà÷÷è: 0" << std::endl;
+		std::cout << "Ð§Ð¸ÑÐ»Ð° Ð¤Ð¸Ð±Ð¾Ð½Ð°Ñ‡Ñ‡Ð¸: 0" << std::endl;
 		return 0;
 	}
-		unsigned long long a{}, b{ 1 }, sum{};
-		std::cout << "×èñëà Ôèáîíà÷÷è: 0 1 ";
-		for (int i{}; i < variable - 2; ++i) {
-			sum = a + b;
-			a = b;
-			b = sum;
-			std::cout << sum << " ";
-		}
-		return 0;
+	
+	unsigned long long a{}, b{ 1 }, sum{};
+	std::cout << "Ð§Ð¸ÑÐ»Ð° Ð¤Ð¸Ð±Ð¾Ð½Ð°Ñ‡Ñ‡Ð¸: 0 1 ";
+	
+	for (int i{}; i < variable - 2; ++i) {
+		sum = a + b;
+		a = b;
+		b = sum;
+		std::cout << sum << " ";
+	}
+	
+	return 0;
 }
 
 int main() {
 	setlocale(LC_ALL, "RU");
 
 	int itemNumber{};
-
-	std::cout << "Ââåäèòå ÷èñëî: ";
+	std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ‡Ð¸ÑÐ»Ð¾: ";
 	std::cin >> itemNumber;
 
 	numbersFibonacci(itemNumber);
